@@ -1,0 +1,14 @@
+ int volatile counter = 0;
+ 
+ int main(){
+	int *p_int;
+	 p_int = &counter;
+	while(*p_int<4){
+	++(*p_int);
+	}
+	p_int = (int *) 0x20000000U;
+	*p_int = 0xDEADBEEF;
+	
+	return 0; 
+	
+}
